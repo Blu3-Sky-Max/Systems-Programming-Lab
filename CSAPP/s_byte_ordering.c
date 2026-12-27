@@ -32,7 +32,7 @@ int main (void) {
 
 	  /* checking if it little endian or big endian
 	   * if you check the if i'm using to value like the
-	   * 0x02 which im checking the first location which is 
+	   * 0x02 which I'm checking the first location which is 
 	   * 8bit. 8bit can hold two value of hex right since 4 bits 
 	   * is for one values */ 
 
@@ -60,14 +60,14 @@ int main (void) {
 
 	  puts(""); 
 
-	   pointer = (uint8_t *) &z; /* i'm using 8bit cause each memory address is 8bits */ 
+	   pointer = (uint8_t *) &z; /* I'm using 8bit cause each memory address is 8bits */ 
 
 
 	   if ( pointer [0] == 0xbc) 
 		   fprintf(stdout,"Little Endian for 64 bits(8byte)\n"); 
 
 	   if ( pointer [0] == 0x00)  
-			 fprintf(stdout, "Big Endian for 64 (8byte) \n");  
+			 fprintf(stdout, "Big Indian for 64 (8byte) \n");  
 
 	  for ( int i=0; i < sizeof(uint64_t) ; i ++) 
 
