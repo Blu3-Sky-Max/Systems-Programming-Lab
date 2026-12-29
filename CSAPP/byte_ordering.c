@@ -12,9 +12,12 @@
 
 typedef unsigned char * byte_pointer; 
 
+ // you can even receive it here as void just to play 
+void show_byte_data_type ( void * dat, size_t size_data ) { 
 
-void show_byte_data_type ( byte_pointer data, size_t size_data ) { 
 
+	// you can use uint8_t *  just to play to
+	byte_pointer data = (byte_pointer) dat; 
 
 
    for ( int i=0; i < size_data; i++) 
